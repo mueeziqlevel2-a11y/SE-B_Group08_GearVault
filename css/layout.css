@@ -563,39 +563,3 @@
     margin-bottom: 0.65rem !important;
   }
 }
-/* Clean Matte Theme Polish (Removes Neon Flashiness Safely) */
-:root {
-  --bg-dark: #0b0c0e;
-  --bg-card: #13151a;
-  --accent-primary: #38bdf8;
-}
-
-body {
-  background: #0b0c0e !important;
-  background-image: none !important;
-}
-
-/* Remove glowing neon shadows from cards, buttons, and badges */
-.card, .product-card, .hero-card, .summary-box, .btn, .badge, nav, header {
-  box-shadow: none !important;
-}
-
-/* Give cards a clean, subtle matte border instead of glowing outlines */
-.card, .product-card, .hero-card, .summary-box, .filter-panel {
-  background-color: #13151a !important;
-  border: 1px solid rgba(255, 255, 255, 0.08) !important;
-}
-
-/* Soften loud gradient hero text to crisp solid white/ice-blue */
-.hero-title span, .gradient-text, h1 span {
-  background: none !important;
-  -webkit-text-fill-color: #38bdf8 !important;
-  color: #38bdf8 !important;
-}
-
-/* Tone down overly saturated purple/cyan buttons to clean matte accents */
-.btn-primary, .btn-info {
-  background: #0284c7 !important;
-  border-color: #0284c7 !important;
-  color: #ffffff !important;
-}
